@@ -13,7 +13,7 @@ flowchart LR
 
 # Legacy Data Pipeline
 
-An end-to-end data pipeline that turns legacy file exports into analytics-ready
+An end-to-end data pipeline that turns legacy file exports and streaming data into analytics-ready
 data marts. It preserves source files, standardizes data in Parquet, and uses
 automated tests and reconciliation reports to verify data across pipeline stages.
 
