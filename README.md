@@ -19,7 +19,7 @@ automated tests and reconciliation reports to verify data across pipeline stages
 
 | Stage | What it does |
 | --- | --- |
-| **Ingestion** | Lands CSV and XLSX files, including exports delivered over SFTP, and preserves them as received. |
+| **Ingestion** | Lands CSV and XLSX files, FinTech streaming data too. including exports delivered over SFTP, and preserves them as received. |
 | **Standardization** | Converts source data to Parquet for column-oriented storage and efficient analytical queries. |
 | **Staging** | Loads Parquet data into a staging layer in DuckDB or a cloud data warehouse. |
 | **Transformation** | Uses dbt models to transform staged data into analytical data marts. |
