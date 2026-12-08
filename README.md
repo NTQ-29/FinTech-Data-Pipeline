@@ -17,17 +17,6 @@ An end-to-end data pipeline that turns legacy file exports and streaming data in
 data marts. It preserves source files, standardizes data in Parquet, and uses
 automated tests and reconciliation reports to verify data across pipeline stages.
 
-## Architecture
-
-```mermaid
-flowchart LR
-    A["Source exports (CSV, XLSX, SFTP deliveries)"] --> B["Raw landing storage"]
-    B --> C["Parquet"]
-    C --> D["Staging (DuckDB or cloud warehouse)"]
-    D --> E["dbt transformations"]
-    E --> F["Analytical data marts"]
-```
-
 | Stage | What it does |
 | --- | --- |
 | **Ingestion** | Lands CSV and XLSX files, including exports delivered over SFTP, and preserves them as received. |
